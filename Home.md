@@ -15,9 +15,12 @@ API & Services > Credentials > Create Credentials > OAuth client ID
 1. OAuth client created > Download JSON (This is called credentials.json)
 
 ## Generate refresh token
-There are two methods for this,   
+There are two methods for this, 
+     
 First one, most easy one is simply using https://replit.com/@bunnybad/Generate-Gmail-Token. Click on run and simply paste the whole contents of credentials.json file.
-
+Open the prompted link in browser and allow all the permissions.   
+Now you will see an error page in browser, but don't worry, all we need is the code from that page url. Copy the code and again paste it in the terminal.  
+  
 Second one in doing git clone of this repo. And executing `npm install` then `node Generate-Gmail-Token.js` in terminal.
 
 now save the refresh_token somewhere securely.
