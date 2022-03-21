@@ -8,6 +8,7 @@ Search for Gmail API and enable it.
 API & Services > OAuth consent screen > External > Create
 1. In App information only fill App name, User supported email and Developer contact info.
 1. In Scopes and other tabs just click on save and continue.
+1. Then click on Publish APP.
 
 API & Services > Credentials > Create Credentials > OAuth client ID
 1. Application type = Web Application
