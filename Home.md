@@ -18,17 +18,21 @@ API & Services > Credentials > Create Credentials > OAuth client ID
 ## Generate refresh token
 There are two methods for this, 
      
-First one, most easy one is simply using https://replit.com/@bunnybad/Generate-Gmail-Token. Click on run and simply paste the whole contents of credentials.json file.
-Open the prompted link in browser and allow all the permissions.   
-Now you will see an error page in browser, but don't worry, all we need is the code from that page url. Copy the code and again paste it in the terminal.  
+**First one**, most easy one is simply using https://replit.com/@bunnybad/Generate-Gmail-Token. Click on run and simply paste the whole contents of credentials.json file.
+Open the prompted link in browser, Now you will see an `Google hasn’t verified this app` warn, Just click on Advanced and Allow it.
+and allow all the permissions.   
+Now you will see an error page in browser, but don't worry, all we need is the code from that page url.     
+The url will look like:       
+[https://localhost/?code=`4/AAAAAAAAAAAAAAAAAAAAAAA`&scope=https://www.googleapis.com/auth/gmail.readonly]    
+Get that highlighted code part and paste in the terminal.
   
-Second one in doing git clone of this repo. And executing `npm install` then `node Generate-Gmail-Token.js` in terminal.
+**Second method** in doing git clone of this repo. And executing `npm install` then `node Generate-Gmail-Token.js` in terminal.
 
 now save the refresh_token somewhere securely.
 
 # 2. Getting WhatsApp web token
 Again there are two ways,  
-First one, most simple one, login to https://web.whatsapp.com/ in a computer. Open browser console (ctrl+shift+I) and paste the below code (Credits goes to @tuhinpal)
+**First one**, most simple one, login to https://web.whatsapp.com/ in a computer. Open browser console (ctrl+shift+I) and paste the below code (Credits goes to @tuhinpal)
 ```
 const WhatsBlob = document.createElement("a");
 WhatsBlob.href = URL.createObjectURL(new Blob([JSON.stringify({
@@ -47,7 +51,7 @@ WhatsBlob.dispatchEvent(
     })
 );
 ```     
-Second method is by simply cloning the repo and running `node Generate-WA-Token.js `          
+**Second method** is by simply cloning the repo and running `node Generate-WA-Token.js `          
 
 # 3. MongoDB URL
 Now you need MongoDB, You can create it for free. Follow these steps (Credits goes to @tuhinpal)    
